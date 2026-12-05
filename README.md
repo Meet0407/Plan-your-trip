@@ -10,4 +10,4 @@ Developed a comprehensive travel booking platform using React.js, Python, Django
 ⭐ Reviews & Ratings: User feedback system for hotels and transportation.
 📋 Booking Management: Manage booking history and travel information
 
-Technologies: React.js, Python, Django, HTML, CSS
+Technologies: React.js, Python, Django, HTML, CSS, SQLite.
